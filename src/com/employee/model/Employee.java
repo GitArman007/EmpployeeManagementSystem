@@ -69,7 +69,7 @@ public abstract class Employee implements Serializable {
     }
 
     public void setEmail(String email) {
-        if (email == null || !email.contains("@")) {
+        if (email == null || !email.contains("@") || email.indexOf("@") != email.lastIndexOf("@") ) {
             throw new IllegalArgumentException("Invalid email format.");
         }
         this.email = email;
